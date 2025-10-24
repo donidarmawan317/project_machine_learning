@@ -1,0 +1,16 @@
+# credit_card_fraud/.gitignore
+
+# Keep figures in git
+!figures/
+figures/*.png
+
+# Ignore potentially large or sensitive artifacts
+models/
+*.pkl
+*.joblib
+data/
+cache/
+working/
+
+# Jupyter checkpoints (local)
+.ipynb_checkpoints/

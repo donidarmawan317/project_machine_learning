@@ -1,0 +1,57 @@
+# -------- Root .gitignore (applies to all subfolders) --------
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python cache / build
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.build/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+*.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+*.nbconvert*
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+
+# Data (keep small samples by placing them in a `data/sample/` and unignore if needed)
+data/
+datasets/
+input/
+cache/
+working/
+
+# Kaggle-like working dirs (if created)
+/kaggle/working/
+/kaggle/temp/
+/kaggle/cache/
+
+# Model artifacts (prefer LFS; otherwise ignore)
+models/
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# Figures — keep images by default (DO NOT ignore *.png/*.jpg)
+# If you accidentally ignore images elsewhere, unignore them like this:
+#!*.png
+#!*.jpg

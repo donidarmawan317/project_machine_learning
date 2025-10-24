@@ -1,0 +1,15 @@
+# malicious_url_detection_ML/.gitignore
+
+# Keep plots in git
+!figures/
+figures/*.png
+
+# Ignore cache and large artifacts
+cache/
+models/
+*.pkl
+*.joblib
+data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
