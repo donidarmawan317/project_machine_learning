@@ -14,14 +14,13 @@ Each project has its own notebook and README. The root README gives you a quick 
 PROJECT_MONOREPO/
 ├─ credit_card_fraud/
 │  ├─ README.md
-│  ├─ cc-fraud-detection-2023.ipynb
-│  ├─ figures/            # images you want to show in README
-│  └─ data/               # optional (usually ignored); keep a README.md placeholder
+│  ├─ notebooks/
+│  └─ figures/                         
 ├─ malicious_url_detection_ML/
 │  ├─ README.md
-│  ├─ detecting-malicious-urls.ipynb
+│  ├─ notebooks/
 │  ├─ figures/
-│  ├─ models/
+│  └─ models/
 ├─ .gitignore
 └─ README.md              # (this file)
 ```
@@ -33,23 +32,6 @@ PROJECT_MONOREPO/
   - [`credit_card_fraud/README.md`](credit_card_fraud/README.md)  
   - [`malicious_url_detection_ML/README.md`](malicious_url_detection_ML/README.md)
 ---
-
-## 🖼️ Embedding images in per‑project README
-Place PNGs under each project's `figures/` and use **relative paths**:
-
-```md
-![PR Curve](figures/precision_recall_curve.png)
-![Class Distribution](figures/class_distribution.png)
-```
-
-From the **root README**, reference them through the project path:
-
-```md
-![Fraud PR Curve](credit_card_fraud/figures/precision_recall_curve.png)
-```
-
-
-
 
 ---
 
